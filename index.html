@@ -112,6 +112,7 @@
 }
 </script>
 
+<script>document.documentElement.classList.add("lx-on")</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
@@ -446,10 +447,23 @@
 <nav class="nav" aria-label="Main navigation"><a class="nv-logo" href="https://www.oceanbluecleaning.com/" aria-label="Ocean Blue Cleaning home"><img src="https://paymegpt.com/objects/quick-uploads/2/3bd6f33b523163d4.jpg" alt="Ocean Blue Cleaning Services logo" width="60" height="60"></a><div class="nv-links" id="nvLinks"><a href="https://www.oceanbluecleaning.com/services/">Services</a><a href="https://www.oceanbluecleaning.com/#areas">Service Areas</a><a href="https://www.oceanbluecleaning.com/reviews/">Reviews</a><a href="https://www.oceanbluecleaning.com/blog/">Blog</a><a href="https://www.oceanbluecleaning.com/about/">About</a><a href="https://www.oceanbluecleaning.com/contact/">Contact</a></div><a class="nv-call" href="tel:8437072268" aria-label="Call Ocean Blue Cleaning at (843) 707-2268"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>(843) 707-2268</span></a><button class="nv-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nvLinks"><i></i><i></i><i></i></button></nav>
 
 <main>
+<section class="vh-film" aria-label="Ocean Blue Cleaning video">
+  <div class="vh-frame">
+    <video class="hero-video" id="oceanHeroVideo" autoplay muted loop playsinline webkit-playsinline preload="auto" disablepictureinpicture aria-label="Ocean Blue Cleaning Services video">
+      <source src="https://paymegpt.com/objects/quick-uploads/2/67f71db030b7ed9e.mp4" type="video/mp4">
+      <a href="https://paymegpt.com/objects/quick-uploads/2/67f71db030b7ed9e.mp4">Watch the Ocean Blue Cleaning video</a>
+    </video>
+    <button class="film-toggle" id="oceanFilmToggle" type="button" aria-controls="oceanHeroVideo" aria-label="Play video" hidden>
+      <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.8v16.4L20 12z"/></svg>
+      <svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h5v16H5zm9 0h5v16h-5z"/></svg>
+      <span>Play video</span>
+    </button>
+  </div>
+</section>
 <section class="hero" aria-labelledby="hero-heading">
   <div class="hero-content">
     <div class="hero-badge"><span class="hero-badge-text">Family-Owned · Fully Insured · Lowcountry Locals</span></div>
-    <h1 id="hero-heading">Spotless homes, <em contenteditable="true">peaceful</em> minds across the Lowcountry.</h1>
+    <h1 id="hero-heading">Spotless homes, <em>peaceful</em> minds across the Lowcountry.</h1>
     <p>Trusted residential and commercial cleaning services for Bluffton, Hilton Head Island, and the surrounding Beaufort County coast. Over a decade of detail, done right.</p>
     <div class="hero-cta-row">
       <a href="#quote" class="btn-primary">Get a Free Quote <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
@@ -461,17 +475,18 @@
       <div class="trust-item"><div class="trust-item-icon"><svg aria-hidden="true"><use href="#i-sparkles"></use></svg></div><div class="trust-title">Satisfaction Guaranteed</div><div class="trust-desc">If it's not right, we make it right on us</div></div>
     </div>
   </div>
-  <div class="hero-visual" aria-hidden="true">
-    <div class="hero-image" role="img" aria-label="Professional cleaner at work in a Lowcountry home"></div>
+  <div class="hero-visual">
+    <div class="hero-image lx lx-img"><img src="https://paymegpt.com/objects/quick-uploads/2/62712dc07abd85d3.jpg" alt="Ocean Blue Cleaning owner Gladys Horta welcoming a client in a Lowcountry home" width="720" height="1280" fetchpriority="high" decoding="async"></div>
     <div class="hero-card hero-card-1"><div class="card-icon"><svg aria-hidden="true"><use href="#i-star"></use></svg></div><div class="card-text"><strong>Top-Rated Locally</strong><span>Trusted across the Lowcountry</span></div></div>
     <div class="hero-card hero-card-2"><div class="card-icon"><svg aria-hidden="true"><use href="#i-wave"></use></svg></div><div class="card-text"><strong>Bluffton &amp; HHI</strong><span>Lowcountry born &amp; based</span></div></div>
   </div>
 </section>
 
+<div class="lx-marquee" role="region" aria-label="Lowcountry communities we serve"><div class="lx-track"><div class="lx-row"><span>Sea Pines</span><i aria-hidden="true"></i><span>Palmetto Bluff</span><i aria-hidden="true"></i><span>Colleton River</span><i aria-hidden="true"></i><span>Berkeley Hall</span><i aria-hidden="true"></i><span>Belfair</span><i aria-hidden="true"></i><span>Hampton Lake</span><i aria-hidden="true"></i><span>Palmetto Dunes</span><i aria-hidden="true"></i><span>Wexford</span><i aria-hidden="true"></i><span>Long Cove Club</span><i aria-hidden="true"></i><span>Moss Creek</span><i aria-hidden="true"></i><span>Sun City</span><i aria-hidden="true"></i><span>Old Town Bluffton</span><i aria-hidden="true"></i></div><div class="lx-row" aria-hidden="true"><span>Sea Pines</span><i aria-hidden="true"></i><span>Palmetto Bluff</span><i aria-hidden="true"></i><span>Colleton River</span><i aria-hidden="true"></i><span>Berkeley Hall</span><i aria-hidden="true"></i><span>Belfair</span><i aria-hidden="true"></i><span>Hampton Lake</span><i aria-hidden="true"></i><span>Palmetto Dunes</span><i aria-hidden="true"></i><span>Wexford</span><i aria-hidden="true"></i><span>Long Cove Club</span><i aria-hidden="true"></i><span>Moss Creek</span><i aria-hidden="true"></i><span>Sun City</span><i aria-hidden="true"></i><span>Old Town Bluffton</span><i aria-hidden="true"></i></div></div></div>
 <section class="showcase" aria-labelledby="showcase-heading">
   <div class="showcase-inner">
-    <div class="showcase-image" role="img" aria-label="Clean, bright Lowcountry home interior"></div>
-    <div class="showcase-text">
+    <div class="showcase-image lx lx-img"><img src="https://paymegpt.com/objects/quick-uploads/2/008c8a844c0083de.jpg" alt="Two Ocean Blue Cleaning team members in OBC polos polishing a marble bathroom vanity" width="720" height="1280" loading="lazy" decoding="async"></div>
+    <div class="showcase-text lx" style="--d:.15s">
       <div class="eyebrow">Why Ocean Blue</div>
       <h2 id="showcase-heading">Detail-driven cleans, every <em>single</em> visit.</h2>
       <p>We don't cut corners. We clean them. From kitchen baseboards to windowsills, every Ocean Blue clean follows a consistent checklist tuned for Lowcountry homes. Whether you're a full-time resident, a snowbird, or a vacation rental host, you'll notice the difference.</p>
@@ -483,6 +498,16 @@
   </div>
 </section>
 
+<section class="lx-team" aria-labelledby="lx-team-heading">
+  <div class="lx-team-media lx lx-img"><img id="lxTeamImg" src="https://paymegpt.com/objects/quick-uploads/2/a9f3fb90611cb56a.jpg" alt="Ocean Blue Cleaning team in navy OBC polos cleaning a bright Lowcountry kitchen" width="1536" height="1024" loading="lazy" decoding="async"></div>
+  <div class="lx-team-copy lx" style="--d:.2s">
+    <div class="eyebrow">Meet the team</div>
+    <h2 id="lx-team-heading">The people behind every <em>spotless</em> home.</h2>
+    <p>Ocean Blue is family-owned and led by owner Gladys Horta. Our team arrives in uniform, ready to care for your home the way we would care for our own.</p>
+    <a class="lx-link" href="https://www.oceanbluecleaning.com/about/">Meet Gladys <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+  </div>
+</section>
+
 <section id="services" aria-labelledby="services-heading">
   <div class="section-header reveal">
     <div class="eyebrow">What We Do</div>
@@ -491,18 +516,18 @@
   </div>
   <div class="services-grid">
     <article class="service-card reveal">
-      <div class="service-icon" aria-hidden="true"><svg><use href="#i-home"></use></svg></div>
+      <div class="service-photo"><img src="https://paymegpt.com/objects/generated-images/2/1797872093097-fc4de2381e29609f.jpg" alt="Ocean Blue Cleaning team members tidying a bright coastal living room" width="1536" height="1152" loading="lazy" decoding="async"></div>
       <h3>House Cleaning</h3>
       <p>Recurring or one-time house cleaning for full-time residents, second homes, and snowbirds across the Lowcountry. We follow a detailed checklist every visit so nothing is ever overlooked, from ceiling fans to baseboards. Choose weekly, bi-weekly, or monthly scheduling that works around your life.</p>
     </article>
     <article class="service-card reveal">
-      <div class="service-icon" aria-hidden="true"><svg><use href="#i-building"></use></svg></div>
+      <div class="service-photo"><img src="https://paymegpt.com/objects/generated-images/2/1797872131341-d1e0c0e9334216d1.jpg" alt="Ocean Blue Cleaning team members cleaning a conference table and desk in a bright office" width="1536" height="1152" loading="lazy" decoding="async"></div>
       <h3>Office Cleaning</h3>
       <p>Reliable, scheduled office cleaning so your team walks into a fresh, productive space every morning. We work around your business hours and tailor each visit to your layout, from open-plan workspaces to private offices, conference rooms, and shared kitchens. Consistent service you can count on.</p>
     </article>
 
     <article class="service-card reveal">
-      <div class="service-icon" aria-hidden="true"><svg><use href="#i-sparkles"></use></svg></div>
+      <div class="service-photo"><img src="https://paymegpt.com/objects/generated-images/2/1797872169143-5478825409ae9a2b.jpg" alt="Ocean Blue Cleaning team member detail scrubbing beside a soaking tub in a marble bathroom" width="1536" height="1152" loading="lazy" decoding="async"></div>
       <h3>Deep Cleaning</h3>
       <p>A top-to-bottom refresh for move-ins, move-outs, post-construction, and seasonal resets. We go beyond the surface: inside appliances, behind furniture, grout lines, and every corner that routine cleaning doesn't reach. The perfect starting point before beginning a regular cleaning plan.</p>
     </article>
@@ -867,5 +892,52 @@ formEl.addEventListener('submit', async (e) => {
   }
 });
 </script>
+<script>
+(function(){
+  var video=document.getElementById('oceanHeroVideo');
+  var toggle=document.getElementById('oceanFilmToggle');
+  if(!video||!toggle)return;
+  var label=toggle.querySelector('span');
+  var manuallyPaused=false;
+  var pending=false;
+  video.defaultMuted=true;video.muted=true;video.playsInline=true;video.loop=true;toggle.hidden=false;
+  function updateControl(){var playing=!video.paused&&!video.ended;var text=playing?'Pause video':'Play video';toggle.classList.toggle('is-playing',playing);toggle.setAttribute('aria-label',text);label.textContent=text;}
+  function startVideo(){
+    if(manuallyPaused||pending||!video.paused||document.hidden)return;
+    video.muted=true;
+    var attempt=video.play();
+    if(attempt&&typeof attempt.then==='function'){pending=true;attempt.then(function(){pending=false;updateControl();}).catch(function(){pending=false;updateControl();});}
+  }
+  video.addEventListener('playing',updateControl);
+  video.addEventListener('pause',updateControl);
+  video.addEventListener('canplay',startVideo);
+  video.addEventListener('error',function(){toggle.hidden=true;video.controls=true;});
+  toggle.addEventListener('click',function(){if(video.paused){manuallyPaused=false;startVideo();}else{manuallyPaused=true;video.pause();}});
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)startVideo();});
+  window.addEventListener('pageshow',startVideo);
+  function retryAfterInteraction(event){if(toggle.contains(event.target))return;if(!manuallyPaused&&video.paused)startVideo();document.removeEventListener('touchend',retryAfterInteraction);document.removeEventListener('click',retryAfterInteraction);}
+  document.addEventListener('touchend',retryAfterInteraction,{passive:true});
+  document.addEventListener('click',retryAfterInteraction);
+  if('IntersectionObserver' in window){var filmObserver=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting&&!manuallyPaused)startVideo();});},{threshold:.15});filmObserver.observe(video);}
+  updateControl();startVideo();
+})();
+</script>
 <script>(function(){var b=document.querySelector('.nv-burger'),l=document.getElementById('nvLinks');if(!b||!l)return;b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')});l.addEventListener('click',function(e){if(e.target.tagName==='A'){l.classList.remove('open');b.setAttribute('aria-expanded','false')}})})();</script>
+<script>
+(function(){
+  var els=document.querySelectorAll('.lx');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('lx-in')});return;}
+  var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('lx-in');o.unobserve(e.target);}});},{threshold:.12});
+  els.forEach(function(e){o.observe(e)});
+  setTimeout(function(){document.querySelectorAll('.hero .lx').forEach(function(e){e.classList.add('lx-in')})},2500);
+  var img=document.getElementById('lxTeamImg');
+  var calm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(img&&!calm){
+    var tick=false;
+    function move(){tick=false;if(window.innerWidth<=900){img.style.transform='';return;}var r=img.parentNode.getBoundingClientRect(),vh=window.innerHeight;if(r.bottom<0||r.top>vh)return;var p=(r.top+r.height/2-vh/2)/vh;img.style.transform='translate3d(0,'+(p*-6).toFixed(2)+'%,0)';}
+    window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(move);}},{passive:true});
+    window.addEventListener('resize',move);move();
+  }
+})();
+</script>
 </body></html>
