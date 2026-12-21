@@ -41,3 +41,4 @@ footer{background:var(--d);color:rgba(255,255,255,.85);padding:46px 5% 28px;text
 footer .links{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;margin-bottom:16px}
 footer a{color:rgba(255,255,255,.8);text-decoration:none;font-size:.92rem}footer a:hover{color:#7FE5D0}
 footer .small{font-size:.85rem;opacity:.6}
+.chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px 24px;list-style:disc;padding:0 0 0 22px;margin-top:20px;text-align:left}.chips li{background:none;border:0;border-radius:0;padding:0;font-size:1rem;font-weight:500;color:#0A4D6E;transform:none;box-shadow:none}.chips li::marker{color:#36D6B5}.chips li:hover{background:none;transform:none}
