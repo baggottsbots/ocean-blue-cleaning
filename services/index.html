@@ -36,6 +36,7 @@
 ]}
 </script>
 
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
 
 <!-- SEO Meta Tags -->
 <title>Cleaning Services Bluffton and Hilton Head | Ocean Blue</title>
@@ -344,13 +345,19 @@
 
 <main>
 <header class="hero">
-  <div class="eyebrow">Our Services · Bluffton &amp; Hilton Head Island, SC</div>
-  <h1>Cleaning services <em>built for the Lowcountry.</em></h1>
-  <p>Ocean Blue Cleaning is a family-owned, fully insured team based in Bluffton. We clean homes, rentals and offices across Bluffton, Hilton Head Island and Beaufort County. Pick the service that fits, and we will take it from there.</p>
-  <div class="hb"><a class="pb" href="https://www.oceanbluecleaning.com/#quote">Get a Free Quote</a><a class="sb" href="tel:8437072268">Call (843) 707-2268</a></div>
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <div class="eyebrow">Our Services · Bluffton &amp; Hilton Head Island, SC</div>
+      <h1>Cleaning services <em>built for the Lowcountry.</em></h1>
+      <p>Ocean Blue Cleaning is a family-owned, fully insured team based in Bluffton. We clean homes, rentals and offices across Bluffton, Hilton Head Island and Beaufort County. Pick the service that fits, and we will take it from there.</p>
+      <div class="hb"><a class="pb" href="https://www.oceanbluecleaning.com/#quote">Get a Free Quote</a><a class="sb" href="tel:8437072268">Call (843) 707-2268</a></div>
+    </div>
+
+  </div>
 </header>
 
-<section class="sec" aria-label="Our cleaning services">
+<section class="sec services-section" aria-label="Our cleaning services" data-aos="fade-up">
+  <div class="section-kicker">Our expertise</div>
   <h2>What we clean</h2>
   <p>Five focused services, each tailored to the way people actually live and work along the coast.</p>
   <div class="cg">
@@ -362,7 +369,8 @@
   </div>
 </section>
 
-<section class="sec" aria-label="Why Ocean Blue">
+<section class="sec why-section" aria-label="Why Ocean Blue" data-aos="fade-up">
+  <div class="section-kicker">The Ocean Blue difference</div>
   <h2>Why neighbors choose Ocean Blue</h2>
   <div class="cg">
     <div class="ci"><h3>Family-owned and local</h3><p>A Bluffton team, not a franchise. You deal directly with the people doing the work.</p></div>
@@ -370,27 +378,30 @@
     <div class="ci"><h3>Satisfaction guaranteed</h3><p>If something is not right, we make it right. Read what customers say on our <a href="https://www.oceanbluecleaning.com/reviews/">reviews page</a>.</p></div>
     <div class="ci"><h3>Flexible scheduling</h3><p>Weekly, bi-weekly, monthly or one-time, including seasonal and vacation rental schedules.</p></div>
   </div>
+
 </section>
 
-<section class="sec" aria-label="Service areas">
+<section class="sec" aria-label="Service areas" data-aos="fade-up">
+  <div class="section-kicker">Rooted in the Lowcountry</div>
   <h2>Where we work</h2>
   <p>We clean throughout Bluffton, Hilton Head Island and the surrounding Lowcountry, including:</p>
   <ul class="chips"><li>Bluffton</li><li>Hilton Head Island</li><li>Sun City</li><li>Okatie</li><li>Palmetto Bluff</li><li>Sea Pines</li><li>Palmetto Dunes</li><li>Beaufort County</li></ul>
 </section>
 
-<section class="sec faq" aria-label="Frequently asked questions">
+<section class="sec faq" aria-label="Frequently asked questions" data-aos="fade-up">
+  <div class="section-kicker">Good to know</div>
   <h2>Frequently asked questions</h2>
   <details><summary>What areas do you serve?</summary><p>Bluffton, Hilton Head Island, Sun City, Okatie, Palmetto Bluff, Sea Pines, Palmetto Dunes and the rest of Beaufort County, SC. Not sure if you are in our area? Call us.</p></details>
   <details><summary>Are you insured and bonded?</summary><p>Yes. We are a family-owned, fully insured and bonded cleaning company based in Bluffton, SC.</p></details>
   <details><summary>How do I get a cleaning quote?</summary><p>Use the free quote form on our site or call (843) 707-2268. A member of our team will reach out within 24 hours.</p></details>
 </section>
 
-<section class="sec" aria-label="Cleaning services by area">
+<section class="sec" aria-label="Cleaning services by area" data-aos="fade-up">
   <h2>Cleaning services by area</h2>
   <p>Looking for cleaning near you? See our local pages for <a href="https://www.oceanbluecleaning.com/cleaning-services-bluffton-sc/">cleaning services in Bluffton, SC</a> and <a href="https://www.oceanbluecleaning.com/cleaning-services-hilton-head-island-sc/">cleaning services on Hilton Head Island, SC</a>, including the communities we serve.</p>
 </section>
 
-<section class="ctab" aria-label="Get a free quote">
+<section class="ctab" aria-label="Get a free quote" data-aos="fade-up">
   <h2>Let's get your space sparkling</h2>
   <p>Tell us what you need and we will send you a free quote.</p>
   <a class="btn" href="https://www.oceanbluecleaning.com/#quote">Get a Free Quote</a>
@@ -413,4 +424,107 @@
   <div class="small">&copy; 2026 Ocean Blue Cleaning Services · Bluffton, SC</div>
 </footer>
 <script>(function(){var b=document.querySelector('.nv-burger'),l=document.getElementById('nvLinks');if(!b||!l)return;b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')});l.addEventListener('click',function(e){if(e.target.tagName==='A'){l.classList.remove('open');b.setAttribute('aria-expanded','false')}})})();</script>
+<script>
+(function(){
+  var video=document.getElementById('oceanHeroVideo');
+  var toggle=document.getElementById('oceanFilmToggle');
+  if(!video||!toggle)return;
+  var label=toggle.querySelector('span');
+  var manuallyPaused=false;
+  var pending=false;
+
+  video.defaultMuted=true;
+  video.muted=true;
+  video.playsInline=true;
+  video.loop=true;
+  toggle.hidden=false;
+
+  function updateControl(){
+    var playing=!video.paused&&!video.ended;
+    var text=playing?'Pause video':'Play video';
+    toggle.classList.toggle('is-playing',playing);
+    toggle.setAttribute('aria-label',text);
+    label.textContent=text;
+  }
+
+  function startVideo(){
+    if(manuallyPaused||pending||!video.paused||document.hidden)return;
+    video.muted=true;
+    var attempt=video.play();
+    if(attempt&&typeof attempt.then==='function'){
+      pending=true;
+      attempt.then(function(){
+        pending=false;
+        updateControl();
+      }).catch(function(){
+        pending=false;
+        updateControl();
+      });
+    }
+  }
+
+  video.addEventListener('playing',updateControl);
+  video.addEventListener('pause',updateControl);
+  video.addEventListener('canplay',startVideo);
+  video.addEventListener('error',function(){
+    toggle.hidden=true;
+    video.controls=true;
+  });
+
+  toggle.addEventListener('click',function(){
+    if(video.paused){
+      manuallyPaused=false;
+      startVideo();
+    }else{
+      manuallyPaused=true;
+      video.pause();
+    }
+  });
+
+  document.addEventListener('visibilitychange',function(){
+    if(!document.hidden)startVideo();
+  });
+  window.addEventListener('pageshow',startVideo);
+
+  function retryAfterInteraction(event){
+    if(toggle.contains(event.target))return;
+    if(!manuallyPaused&&video.paused)startVideo();
+    document.removeEventListener('touchend',retryAfterInteraction);
+    document.removeEventListener('click',retryAfterInteraction);
+  }
+
+  document.addEventListener('touchend',retryAfterInteraction,{passive:true});
+  document.addEventListener('click',retryAfterInteraction);
+
+  if('IntersectionObserver' in window){
+    var filmObserver=new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting&&!manuallyPaused)startVideo();
+      });
+    },{threshold:.15});
+    filmObserver.observe(video);
+  }
+
+  updateControl();
+  startVideo();
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script> AOS.init({ once: true, duration: 700, offset: 80 }); </script>
+<script>
+(function(){
+  function refreshLayout(){
+    if(window.AOS)AOS.refresh();
+  }
+  document.querySelectorAll('.coastal-gallery img,.band img').forEach(function(image){
+    if(!image.complete)image.addEventListener('load',refreshLayout,{once:true});
+  });
+  var film=document.getElementById('oceanHeroVideo');
+  if(film)film.addEventListener('loadedmetadata',refreshLayout,{once:true});
+  document.querySelectorAll('.faq details').forEach(function(item){
+    item.addEventListener('toggle',refreshLayout);
+  });
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(refreshLayout);
+})();
+</script>
 </body></html>
